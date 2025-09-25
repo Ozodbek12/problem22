@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double x, y;
+    
+    cin >> x >> y;
+
+    double mikeHeight = y * 30.48;
+
+    cout << (mikeHeight > x) << endl;
+
+    return 0;
+    
+}
+
